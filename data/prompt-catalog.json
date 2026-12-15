@@ -1,0 +1,137 @@
+{
+  "count": 12,
+  "prompts": [
+    {
+      "id": "blog-post-draft",
+      "title": "Blog Post Draft from Notes",
+      "category": "Writing",
+      "goal": "Turn rough notes into a structured, publish-ready blog post draft.",
+      "tags": [
+        "blog",
+        "content",
+        "writing"
+      ]
+    },
+    {
+      "id": "email-rewrite-professional",
+      "title": "Rewrite an Email to be Clear & Professional",
+      "category": "Writing",
+      "goal": "Improve an email's clarity, tone, and structure without changing the meaning.",
+      "tags": [
+        "email",
+        "communication",
+        "tone"
+      ]
+    },
+    {
+      "id": "code-explain-debug",
+      "title": "Explain & Debug a Code Snippet",
+      "category": "Coding",
+      "goal": "Understand what code does, why it fails, and how to fix it.",
+      "tags": [
+        "debugging",
+        "code",
+        "python"
+      ]
+    },
+    {
+      "id": "sql-from-question",
+      "title": "Natural Language to SQL Query",
+      "category": "Coding",
+      "goal": "Generate a correct SQL query from a plain-English question.",
+      "tags": [
+        "sql",
+        "data",
+        "analytics"
+      ]
+    },
+    {
+      "id": "summarize-meeting",
+      "title": "Meeting Notes Summarizer",
+      "category": "Analysis",
+      "goal": "Turn raw meeting notes into a clean summary with decisions and action items.",
+      "tags": [
+        "meeting",
+        "summary",
+        "productivity"
+      ]
+    },
+    {
+      "id": "feedback-themes",
+      "title": "Extract Themes from Customer Feedback",
+      "category": "Analysis",
+      "goal": "Group qualitative feedback into themes with evidence and priorities.",
+      "tags": [
+        "research",
+        "feedback",
+        "ux"
+      ]
+    },
+    {
+      "id": "marketing-angles",
+      "title": "Product Marketing Angles & Headlines",
+      "category": "Marketing",
+      "goal": "Generate positioning angles and headline options for a product.",
+      "tags": [
+        "marketing",
+        "copywriting",
+        "positioning"
+      ]
+    },
+    {
+      "id": "landing-page-outline",
+      "title": "Landing Page Outline",
+      "category": "Marketing",
+      "goal": "Draft a conversion-focused landing page structure and copy.",
+      "tags": [
+        "landing-page",
+        "copy",
+        "conversion"
+      ]
+    },
+    {
+      "id": "explain-like-im-five",
+      "title": "Explain a Concept at the Right Level",
+      "category": "Learning",
+      "goal": "Learn a complex topic with a clear explanation tailored to your level.",
+      "tags": [
+        "learning",
+        "explainer",
+        "study"
+      ]
+    },
+    {
+      "id": "study-plan",
+      "title": "Personalized Study Plan",
+      "category": "Learning",
+      "goal": "Create a realistic study plan based on time, level, and goals.",
+      "tags": [
+        "study",
+        "planning",
+        "skills"
+      ]
+    },
+    {
+      "id": "weekly-plan",
+      "title": "Weekly Plan from a Brain Dump",
+      "category": "Productivity",
+      "goal": "Turn a messy task list into a realistic prioritized weekly plan.",
+      "tags": [
+        "planning",
+        "productivity",
+        "prioritization"
+      ]
+    },
+    {
+      "id": "decision-matrix",
+      "title": "Decision Matrix for a Tough Choice",
+      "category": "Productivity",
+      "goal": "Compare options against clear criteria to make a confident decision.",
+      "tags": [
+        "decision",
+        "analysis",
+        "framework"
+      ]
+    }
+  ]
+}
